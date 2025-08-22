@@ -1,0 +1,26 @@
+﻿@model IEnumerable<Crudmvc5.Models.EmpModel>
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(m => m.Name)</th>
+            <th>@Html.DisplayNameFor(m => m.City)</th>
+            <th>@Html.DisplayNameFor(m => m.Age)</th>
+        </tr>
+    </thead>
+
+    @foreach(var item  in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.City</td>
+                    <td>@item.Age</td>
+                </tr>
+            }
+</table>
